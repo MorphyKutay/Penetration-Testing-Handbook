@@ -40,6 +40,8 @@
 - [OSINT Industries](https://osint.industries/): Email/username/phone lookups
 - [Mugetsu](https://mugetsu.io/): X/Twitter username history & meme coin lookups
 - [Epieos](https://epieos.com/): Email address pivots and metadata (when available)
+- [UserSearch](https://usersearch.com/): Professional username, email and phone research across public and premium data in one platform.
+  Some username searches need no account; full access requires an approved professional account (18+), and premium data is paid.
 - [RocketReach](https://rocketreach.co/) / [Apollo](https://www.apollo.io/) / [Dropcontact](https://www.dropcontact.com/) : Enrichment and email pattern guessing
 
 ### People Search
